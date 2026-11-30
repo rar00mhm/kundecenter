@@ -8,7 +8,13 @@
     },
     {
       "name": "E-avis MA",
-      "price": "365 kr. ",
+      "price": "1 måned 365 kr. ",
+      "audience": "",
+      "terms": ""
+    },
+    {
+      "name": "WEB",
+      "price": "2 måneder 455kr. ",
       "audience": "",
       "terms": ""
     }
@@ -17,13 +23,13 @@
     "Indsæt aktuelle driftsbeskeder her."
   ],
   "staff": [
-    "Mandag – normalt (eksempel)",
-    "Tirsdag – normalt (eksempel)"
+    "Mandag – 2 (eksempel)",
+    "Tirsdag – 3 (eksempel)"
   ],
   "topics": [
     {
       "name": "Levering",
-      "desc": "Indsæt vejledning."
+      "desc": "HUSK at kigge i xxx"
     },
     {
       "name": "Enhedskontrol",
@@ -57,5 +63,5 @@
     }
   ],
   "owner": "Kenneth",
-  "updated": "2026-11-30T18:56:48.351Z"
+  "updated": "2026-11-30T19:02:38.874Z"
 }
