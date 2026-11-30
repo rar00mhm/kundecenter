@@ -1,1 +1,61 @@
-{"campaigns":[{"name":"Digitalt introduktionstilbud (eksempel)","price":"Pris og kampagneperiode","audience":"Nye abonnenter","terms":"Indsæt godkendte vilkår og kundesvar."}],"important":["Indsæt aktuelle driftsbeskeder her."],"staff":["Mandag – normalt (eksempel)","Tirsdag – normalt (eksempel)"],"topics":[{"name":"Levering","desc":"Indsæt vejledning."},{"name":"Enhedskontrol","desc":"Indsæt vejledning."},{"name":"Ferieflyt","desc":"Indsæt vejledning."},{"name":"Priser","desc":"Indsæt vejledning."}],"links":[{"name":"Vidensbase","url":""},{"name":"Reklamation","url":""},{"name":"Selvbetjening","url":""},{"name":"Priser","url":""}],"owner":"Kenneth","updated":null}
+{
+  "campaigns": [
+    {
+      "name": "Digitalt introduktionstilbud (eksempel)",
+      "price": "Pris og kampagneperiode",
+      "audience": "Nye abonnenter",
+      "terms": "Indsæt godkendte vilkår og kundesvar."
+    },
+    {
+      "name": "Black Week",
+      "price": "365 kr. ",
+      "audience": "",
+      "terms": ""
+    }
+  ],
+  "important": [
+    "Indsæt aktuelle driftsbeskeder her."
+  ],
+  "staff": [
+    "Mandag – normalt (eksempel)",
+    "Tirsdag – normalt (eksempel)"
+  ],
+  "topics": [
+    {
+      "name": "Levering",
+      "desc": "Indsæt vejledning."
+    },
+    {
+      "name": "Enhedskontrol",
+      "desc": "Indsæt vejledning."
+    },
+    {
+      "name": "Ferieflyt",
+      "desc": "Indsæt vejledning."
+    },
+    {
+      "name": "Priser",
+      "desc": "Indsæt vejledning."
+    }
+  ],
+  "links": [
+    {
+      "name": "Vidensbase",
+      "url": ""
+    },
+    {
+      "name": "Reklamation",
+      "url": ""
+    },
+    {
+      "name": "Selvbetjening",
+      "url": ""
+    },
+    {
+      "name": "Priser",
+      "url": ""
+    }
+  ],
+  "owner": "Kenneth",
+  "updated": "2026-11-30T18:55:28.967Z"
+}
