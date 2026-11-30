@@ -1,13 +1,13 @@
 {
   "campaigns": [
     {
-      "name": "Digitalt introduktionstilbud (eksempel)",
-      "price": "Pris og kampagneperiode",
+      "name": "Black week",
+      "price": "365 kr.",
       "audience": "Nye abonnenter",
       "terms": "Indsæt godkendte vilkår og kundesvar."
     },
     {
-      "name": "Black Week",
+      "name": "E-avis MA",
       "price": "365 kr. ",
       "audience": "",
       "terms": ""
@@ -57,5 +57,5 @@
     }
   ],
   "owner": "Kenneth",
-  "updated": "2026-11-30T18:55:28.967Z"
+  "updated": "2026-11-30T18:56:48.351Z"
 }
